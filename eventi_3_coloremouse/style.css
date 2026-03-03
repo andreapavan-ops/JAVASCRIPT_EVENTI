@@ -1,0 +1,4 @@
+.griglia { display: grid; grid-template-columns: repeat(4, 100px); gap: 4px; }
+.quadrato { width: 100px; height: 100px; background: #ddd; border-radius: 4px; transition: background-color 0.2s; }
+
+button { margin-top: 16px; padding: 8px 20px; font-size: 1rem; cursor: pointer; }

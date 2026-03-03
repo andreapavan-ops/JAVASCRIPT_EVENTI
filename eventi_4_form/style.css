@@ -1,0 +1,20 @@
+.campo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.campo label {
+    width: 60px;
+}
+
+.campo input {
+    margin: 0;
+}
+
+#email-errore {
+    color: red;
+    font-size: 0.85em;
+    display: block;
+}

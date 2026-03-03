@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esercizio 4 — Form di registrazione</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form action="">
+    <div class="campo">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Inserisci il tuo nome">
+    </div>
+
+    <div class="campo">
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" placeholder="es. mario@esempio.it">
+        <span id="email-errore"></span>
+    </div>
+
+    <div class="campo">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="********">
+        <span id="password-errore"></span>
+    </div>
+
+    <div class="campo">
+        <label for="conferma-password">Conferma password:</label>
+        <input type="password" id="conferma-password" name="conferma-password" placeholder="********">
+        <span id="conferma-errore"></span>
+    </div>
+
+    <button id="btn-registrati" disabled>Registrati</button>
+
+</form>
+
+    <script src="script.js"></script>
+</body>
+</html>
